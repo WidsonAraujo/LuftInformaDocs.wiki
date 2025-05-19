@@ -38,3 +38,6 @@ A coleta é a ação em que um veículo retira mercadorias no cliente e leva ao 
 | Tipo 13 – Pré-Coordenação | ❌ |
 
 ---
+
+## Seções
+- [Voltar](Home)
