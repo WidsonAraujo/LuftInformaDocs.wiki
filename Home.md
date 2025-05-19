@@ -9,4 +9,4 @@ A estrutura do sistema inclui funcionalidades de cadastro e consulta de dados, g
 ## Seções
 - [1. Cadastro de Cliente (com contrato)](Cadastro_Clientes)
 - [2. Processo de Coleta](Processo_Coleta)
-- [Colaboração](Colaboracao)
+- [3. Processo de Coordenação – Transporte](Coleta)
