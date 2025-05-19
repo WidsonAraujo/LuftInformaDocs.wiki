@@ -7,6 +7,6 @@ O sistema abrange funcionalidades essenciais como o cadastro detalhado de client
 A estrutura do sistema inclui funcionalidades de cadastro e consulta de dados, gerenciamento de endereços, registro de serviços contratados, controle de processos operacionais como coleta e coordenação, e uma estrutura de banco de dados subjacente para armazenar essas informações.
 
 ## Seções
-- [Instruções de Instalação](Instrucoes-de-Instalacao)
+- [1. Cadastro de Cliente (com contrato)](1. Cadastro de Cliente (com contrato))
 - [FAQ](FAQ)
 - [Colaboração](Colaboracao)
